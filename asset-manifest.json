@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/birthday-wish/static/css/main.fed14669.css",
+    "main.js": "/birthday-wish/static/js/main.7e5c45d3.js",
+    "static/js/453.30a2eb68.chunk.js": "/birthday-wish/static/js/453.30a2eb68.chunk.js",
+    "index.html": "/birthday-wish/index.html",
+    "main.fed14669.css.map": "/birthday-wish/static/css/main.fed14669.css.map",
+    "main.7e5c45d3.js.map": "/birthday-wish/static/js/main.7e5c45d3.js.map",
+    "453.30a2eb68.chunk.js.map": "/birthday-wish/static/js/453.30a2eb68.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fed14669.css",
+    "static/js/main.7e5c45d3.js"
+  ]
+}
